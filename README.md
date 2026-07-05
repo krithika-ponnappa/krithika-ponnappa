@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Krithika Ponnappa 👋
 
-<!--
-**krithika-ponnappa/krithika-ponnappa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 1st year BE student in Robotics & Artificial Intelligence  
+🤖 Passionate about AI, ML and building cool things  
+🌱 Currently learning Machine Learning  
+💬 Ask me about Python or anything AI/Robotics!  
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/krithika-ponnappa-a45873385)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+
+---
+
+## 🚀 Projects
+
+### 💰 Finance Tracker
+A Python-based personal finance tracker to manage and monitor expenses
+
+---
+
+## 💼 Experience
+
+### 🏢 Virtual Internship — Deloitte
+Completed a virtual internship program with Deloitte
+
+---
+
+## 📊 GitHub Stats
+
+![Krithika's GitHub Stats](https://github-readme-stats.vercel.app/api?username=krithika-ponnappa&show_icons=true&theme=tokyonight)
+
+---
+
+⭐️ Always learning, always building!
